@@ -1,0 +1,45 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+*.log
+logs/
+airflow_logs/
+
+# Airflow
+airflow.cfg
+airflow.db/
+airflow-webserver.pid/
+
+# Spark
+spark-warehouse/
+metastore_db/
+
+# Temporary files
+tmp/
+temp/
+
+# IDE settings
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runtime log data (keep sample data in data/sample_logs/)
+data/raw_logs/*
+!data/raw_logs/.gitkeep

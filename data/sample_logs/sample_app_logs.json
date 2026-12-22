@@ -1,0 +1,10 @@
+{"timestamp":"2026-12-22T09:00:00","service":"auth-service","level":"INFO","message":"User login successful"}
+{"timestamp":"2026-12-22T09:00:15","service":"auth-service","level":"ERROR","message":"Database connection failed"}
+{"timestamp":"2026-12-22T09:00:30","service":"payment-service","level":"INFO","message":"Payment initiated"}
+{"timestamp":"2026-12-22T09:00:45","service":"payment-service","level":"WARNING","message":"Payment processing is slow"}
+{"timestamp":"2026-12-22T09:01:00","service":"payment-service","level":"CRITICAL","message":"Payment gateway unavailable"}
+{"timestamp":"2026-12-22T09:01:15","service":"auth-service","level":"DEBUG","message":"Token validation completed"}
+{"timestamp":"2026-12-22T09:01:30","service":"order-service","level":"INFO","message":"Order created successfully"}
+{"timestamp":"2026-12-22T09:01:45","service":"order-service","level":"ERROR","message":"Order processing timeout"}
+{"timestamp":"2026-12-22T09:02:00","service":"auth-service","level":"WARNING","message":"Multiple login attempts detected"}
+{"timestamp":"2026-12-22T09:02:15","service":"order-service","level":"INFO","message":"Order dispatched successfully"}
